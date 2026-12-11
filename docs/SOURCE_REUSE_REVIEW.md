@@ -18,6 +18,12 @@ A curadoria usa fatos de atendimento e resumos editoriais, com links e datas, da
 
 Os contatos são fatos institucionais publicados e conferidos por identidade, não listas de contatos pessoais. As páginas próprias da APAE e FEPE sustentam os canais da central/secretaria indicados; não tornam outros materiais dessas instituições reutilizáveis. O registro continua distinguindo contatos CNES de contatos de página institucional. Fontes individuais estão em [CONTACTS.md](CONTACTS.md), [REHABILITATION.md](REHABILITATION.md) e [SUPPORT_GUIDE.md](SUPPORT_GUIDE.md).
 
+## Operadoras ANS — conferência de 11/12/2026
+
+A [página oficial da ANS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor) publica os arquivos cadastrais de operadoras ativas e canceladas. O piloto inclui `/v1/operators`. A rota entrega campos cadastrais de operadoras, com indicação da fonte e data do arquivo importado. Cidade e UF identificam a sede. O [guia de operadoras](ANS_OPERATORS.md) registra os arquivos e o mapeamento de campos.
+
+A página consultada confirma a origem dos arquivos. Nesta conferência, ela não forneceu uma licença específica para registrar na declaração do marketplace. Antes de concluir a declaração, verificar os metadados dos dois conjuntos no catálogo e registrar a evidência aplicável à redistribuição por API. A carga de planos segue pausada e a rede credenciada não integra o piloto.
+
 ## Ações concretas e dúvida a esclarecer
 
 O pacote mantém procedência e resumos próprios, sem marcas/imagens de terceiros. Não foi criada cobrança, alterada visibilidade ou enviada uma declaração de direitos. Para esclarecer os recursos CNES, o responsável pode enviar ao canal oficial de acesso à informação do Ministério a mensagem abaixo, com os links dos conjuntos e exemplos dos campos (sem arquivo do banco, credenciais ou dados pessoais):
