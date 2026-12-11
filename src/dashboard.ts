@@ -295,7 +295,7 @@ export const DASHBOARD_HTML = String.raw`<!doctype html>
           <article class="panel about-card"><h3>Origem e atualização</h3><p>Exibir a fonte e a data de referência quando estiverem disponíveis. Não presumir que um registro está atualizado quando a data não foi fornecida.</p></article>
           <article class="panel about-card"><h3>Vínculo com rede credenciada</h3><p>Não inferir que um estabelecimento atende determinado plano apenas por constar no CNES ou por existir um produto associado a uma operadora.</p></article>
           <article class="panel about-card"><h3>Ausência de registros</h3><p>Uma consulta vazia deve continuar vazia. Não inserir exemplos ou dados demonstrativos em resultados apresentados como se fossem oficiais.</p></article>
-          <article class="panel about-card"><h3>Limites desta versão</h3><p>A carga do CNES é manual e limitada aos municípios e páginas importados. Atualização automática, cobertura nacional e integração ANS continuam pendentes.</p></article>
+          <article class="panel about-card"><h3>Limites desta versão</h3><p>A carga do CNES é manual e limitada aos municípios e páginas importados. O CNES ainda não tem atualização automática nem cobertura nacional. A consulta de operadoras ANS está disponível. A carga de planos está pausada e a rede credenciada ainda não foi integrada.</p></article>
         </div>
       </section>
 

@@ -70,7 +70,7 @@ O pacote RapidAPI mantém oito consultas, incluindo operadoras. Planos estão pa
 
 ## Atualização mensal
 
-A primeira carga e a repetição foram confirmadas pelo responsável em produção em **24/11/2026**. Após o merge da ativação, o workflow agenda a mesma rotina para **dia 2 de cada mês, às 08h17 UTC (05h17 de Brasília)**. O primeiro horário previsto depois desta alteração é **02/12/2026 às 05h17 de Brasília**. O GitHub pode atrasar uma execução; o cron não garante pontualidade.
+A primeira carga e a repetição foram confirmadas pelo responsável em produção em **24/11/2026**. Após o merge da ativação, o workflow agenda a mesma rotina para **dia 2 de cada mês, às 08h17 UTC (05h17 de Brasília)**. O GitHub pode atrasar uma execução; o cron não garante pontualidade.
 
 O agendamento roda apenas na branch principal e publica usando o secret de importação já configurado. Usa a mesma validação, trava de concorrência, comparação, transação e conferência da rotina manual. Arquivos iguais produzem `unchanged`; falhas de preparação, fonte antiga, redução inesperada ou erro de gravação preservam a base anterior conforme as regras acima. Não há repetição automática de POST.
 
@@ -78,7 +78,7 @@ O agendamento roda apenas na branch principal e publica usando o secret de impor
 
 A execução manual continua com a opção de gravação desmarcada por padrão, permitindo só preparar e conferir o artifact. O agendamento publica automaticamente, sem depender de inputs manuais.
 
-Confira a primeira execução agendada em Actions → Preparar ou importar operadoras ANS. Resumo e histórico mostram se houve atualização ou somente conferência; artifacts permanecem por sete dias. Este código não configura alertas externos ou mensagens. Em repositórios públicos, o GitHub pode desabilitar workflows agendados após períodos de inatividade; se isso ocorrer, conferir e reativar pelo Actions.
+Confira o resultado da execução mensal em Actions → Preparar ou importar operadoras ANS. Resumo e histórico mostram se houve atualização ou somente conferência; artifacts permanecem por sete dias. Este código não configura alertas externos ou mensagens. Em repositórios públicos, o GitHub pode desabilitar workflows agendados após períodos de inatividade; se isso ocorrer, conferir e reativar pelo Actions.
 
 A versão atual das fontes pode mudar mais frequentemente pela ANS; verificar mensalmente é a frequência operacional escolhida para a Girassol, não uma afirmação sobre a periodicidade oficial. Planos, contatos CNES e curadoria de atendimento a TEA não passam a ser atualizados por esse agendamento.
 
