@@ -150,6 +150,11 @@ export const DASHBOARD_HTML = String.raw`<!doctype html>
       .metric { min-height: 118px; }
       .section-head { align-items: flex-start; flex-direction: column; }
     }
+    @media (max-width: 380px) {
+      .topbar { flex-direction: column; }
+      .top-actions { flex-direction: row; flex-wrap: wrap; align-items: center; }
+    }
+    .table-scroll:focus-visible { outline: 3px solid #c18e2c; outline-offset: -3px; }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
     }
@@ -460,6 +465,9 @@ export const DASHBOARD_HTML = String.raw`<!doctype html>
       }
       const scroll = document.createElement("div");
       scroll.className = "table-scroll";
+      scroll.tabIndex = 0;
+      scroll.setAttribute("role", "region");
+      scroll.setAttribute("aria-label", "Tabela de resultados");
       const table = document.createElement("table");
       const thead = document.createElement("thead");
       const headRow = document.createElement("tr");
