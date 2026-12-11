@@ -163,9 +163,8 @@ A verificação automática do repositório executa testes TypeScript, Python, c
 
 1. Concluir a revisão documental e a publicação no RapidAPI.
 2. Manter a carga de planos pausada; o piloto atual segue sem planos. Operadoras estão validadas e mantêm atualização mensal.
-3. Acompanhar a atualização mensal de operadoras ANS, com validação, comparação de alterações e histórico.
-4. Conferir a primeira execução agendada, prevista para **02/12/2026 às 05h17 de Brasília**, sujeita a atraso do GitHub.
-5. Manter revisão periódica de contatos e atendimento, priorizando informação útil em vez de ampliar o escopo sem necessidade.
+3. Conferir no GitHub Actions o resultado da atualização mensal de operadoras ANS, incluindo validação, comparação de alterações e histórico.
+4. Manter revisão periódica de contatos e atendimento, priorizando informação útil em vez de ampliar o escopo sem necessidade.
 
 O workflow atualiza operadoras ANS todo dia 2 às 05h17 de Brasília. É possível pausar o agendamento com a variável `ANS_MONTHLY_SYNC_ENABLED=false`, sem impedir a execução manual. A associação entre estabelecimento e rede de um plano exigirá fonte específica adicional.
 
